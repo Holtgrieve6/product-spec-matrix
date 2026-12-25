@@ -1,0 +1,12 @@
+[
+  {
+    "observation": 5,
+    "source_url": "https://specs.example.test/failed",
+    "captured_at": "2026-12-25T12:00:00Z",
+    "reason": "unaccepted_observation"
+  },
+  {
+    "source_url": "https://specs.example.test/unidentified",
+    "reason": "explicit_product_id_required"
+  }
+]

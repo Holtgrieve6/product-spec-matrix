@@ -1,0 +1,7 @@
+product_id,field,status,agreed_value,unit,observations
+M100,mass,conflict,,,2
+M100,power,agreed,12,W,2
+M100,material,agreed,aluminum,,2
+M200,mass,agreed,510,g,1
+M200,power,missing,,,0
+M200,material,agreed,polymer,,1

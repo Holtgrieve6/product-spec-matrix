@@ -1,0 +1,11 @@
+{
+  "mode": "demo",
+  "products": 2,
+  "field_statuses": {
+    "conflict": 1,
+    "agreed": 4,
+    "missing": 1
+  },
+  "page_review_records": 2,
+  "comparison": "Literal value/unit agreement only; no automatic unit conversion or purchasing recommendation."
+}

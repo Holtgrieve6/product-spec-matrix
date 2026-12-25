@@ -1,0 +1,145 @@
+[
+  {
+    "product_id": "M100",
+    "declared_titles": [
+      "Fictional Mesa M100",
+      "Fictional Mesa M100"
+    ],
+    "source_urls": [
+      "https://specs.example.test/m100/manual",
+      "https://specs.example.test/m100/overview"
+    ],
+    "fields": [
+      {
+        "field": "mass",
+        "label": "Mass",
+        "expected_unit": "g",
+        "status": "conflict",
+        "candidates": [
+          {
+            "field": "mass",
+            "value_raw": "420",
+            "unit_raw": "g",
+            "shape_ok": true,
+            "source_url": "https://specs.example.test/m100/manual",
+            "captured_at": "2026-12-25T12:00:00Z"
+          },
+          {
+            "field": "mass",
+            "value_raw": "0.42",
+            "unit_raw": "kg",
+            "shape_ok": true,
+            "source_url": "https://specs.example.test/m100/overview",
+            "captured_at": "2026-12-25T12:00:00Z"
+          }
+        ]
+      },
+      {
+        "field": "power",
+        "label": "Power",
+        "expected_unit": "W",
+        "status": "agreed",
+        "candidates": [
+          {
+            "field": "power",
+            "value_raw": "12",
+            "unit_raw": "W",
+            "shape_ok": true,
+            "source_url": "https://specs.example.test/m100/manual",
+            "captured_at": "2026-12-25T12:00:00Z"
+          },
+          {
+            "field": "power",
+            "value_raw": "12",
+            "unit_raw": "W",
+            "shape_ok": true,
+            "source_url": "https://specs.example.test/m100/overview",
+            "captured_at": "2026-12-25T12:00:00Z"
+          }
+        ],
+        "value_raw": "12",
+        "unit_raw": "W"
+      },
+      {
+        "field": "material",
+        "label": "Material",
+        "expected_unit": "",
+        "status": "agreed",
+        "candidates": [
+          {
+            "field": "material",
+            "value_raw": "aluminum",
+            "unit_raw": "",
+            "shape_ok": true,
+            "source_url": "https://specs.example.test/m100/manual",
+            "captured_at": "2026-12-25T12:00:00Z"
+          },
+          {
+            "field": "material",
+            "value_raw": "aluminum",
+            "unit_raw": "",
+            "shape_ok": true,
+            "source_url": "https://specs.example.test/m100/overview",
+            "captured_at": "2026-12-25T12:00:00Z"
+          }
+        ],
+        "value_raw": "aluminum",
+        "unit_raw": ""
+      }
+    ]
+  },
+  {
+    "product_id": "M200",
+    "declared_titles": [
+      "Fictional Mesa M200"
+    ],
+    "source_urls": [
+      "https://specs.example.test/m200"
+    ],
+    "fields": [
+      {
+        "field": "mass",
+        "label": "Mass",
+        "expected_unit": "g",
+        "status": "agreed",
+        "candidates": [
+          {
+            "field": "mass",
+            "value_raw": "510",
+            "unit_raw": "g",
+            "shape_ok": true,
+            "source_url": "https://specs.example.test/m200",
+            "captured_at": "2026-12-25T12:00:00Z"
+          }
+        ],
+        "value_raw": "510",
+        "unit_raw": "g"
+      },
+      {
+        "field": "power",
+        "label": "Power",
+        "expected_unit": "W",
+        "status": "missing",
+        "candidates": []
+      },
+      {
+        "field": "material",
+        "label": "Material",
+        "expected_unit": "",
+        "status": "agreed",
+        "candidates": [
+          {
+            "field": "material",
+            "value_raw": "polymer",
+            "unit_raw": "",
+            "shape_ok": true,
+            "source_url": "https://specs.example.test/m200",
+            "captured_at": "2026-12-25T12:00:00Z"
+          }
+        ],
+        "value_raw": "polymer",
+        "unit_raw": ""
+      }
+    ]
+  }
+]

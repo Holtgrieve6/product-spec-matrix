@@ -1,0 +1,10 @@
+{
+  "name": "product-spec-matrix",
+  "description": "Join explicit product identifiers across approved pages while retaining raw specification values, units, sources and conflicting observations.",
+  "topics": [
+    "python",
+    "product-data",
+    "data-quality",
+    "provenance"
+  ]
+}

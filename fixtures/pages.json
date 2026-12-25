@@ -1,0 +1,54 @@
+{
+  "mode": "demo",
+  "pages": [
+    {
+      "captured_at": "2026-12-25T12:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "format": "html",
+      "source_url": "https://specs.example.test/m100/manual",
+      "path": "a1.html"
+    },
+    {
+      "captured_at": "2026-12-25T12:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "format": "html",
+      "source_url": "https://specs.example.test/m100/overview",
+      "path": "a2.html"
+    },
+    {
+      "captured_at": "2026-12-25T12:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "format": "html",
+      "source_url": "https://specs.example.test/m200",
+      "path": "b.html"
+    },
+    {
+      "captured_at": "2026-12-25T12:00:00Z",
+      "status": "completed",
+      "success": true,
+      "http_status": 200,
+      "truncated": false,
+      "format": "html",
+      "source_url": "https://specs.example.test/unidentified",
+      "path": "unknown.html"
+    },
+    {
+      "captured_at": "2026-12-25T12:00:00Z",
+      "status": "failed",
+      "success": false,
+      "http_status": 404,
+      "truncated": false,
+      "format": "html",
+      "source_url": "https://specs.example.test/failed"
+    }
+  ]
+}

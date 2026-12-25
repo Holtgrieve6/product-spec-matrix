@@ -1,0 +1,17 @@
+[
+  {
+    "key": "mass",
+    "label": "Mass",
+    "unit": "g"
+  },
+  {
+    "key": "power",
+    "label": "Power",
+    "unit": "W"
+  },
+  {
+    "key": "material",
+    "label": "Material",
+    "unit": ""
+  }
+]
